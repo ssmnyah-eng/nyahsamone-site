@@ -100,6 +100,9 @@ nav .wrap{display:flex;align-items:center;gap:16px;min-height:66px}
 .mini b{font-family:"Plus Jakarta Sans";font-size:36px;display:block;line-height:1.1;letter-spacing:-.04em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:6px}
 .quote{margin:28px 0 0;background:linear-gradient(135deg,rgba(255,77,141,.16),rgba(255,138,92,.1));border:1px solid rgba(255,255,255,.12);color:var(--white);border-radius:28px;padding:clamp(26px,4vw,48px);font-family:"Plus Jakarta Sans";font-size:clamp(20px,2.4vw,27px);font-weight:600;line-height:1.4;letter-spacing:-.02em}
 .quote{font-style:italic}
+.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+.quotes .quote{margin:0}
+@media(max-width:900px){.quotes{grid-template-columns:minmax(0,1fr)}}
 .quote cite{display:block;font-style:normal;font-family:Inter;font-size:15px;font-weight:500;margin-top:16px;color:rgba(255,255,255,.7)}
 
 .tabs{display:inline-flex;flex-wrap:wrap;gap:4px;margin:20px 0 26px;background:#f1eef3;border-radius:999px;padding:5px}
@@ -398,7 +401,10 @@ a.back{font-weight:600;text-decoration:none;color:var(--pink)}
    <div class="mini"><b>500+</b>followers in under a week on my own home organizing page, with videos that drew 71,252 and 52,738 views.</div>
    <div class="mini"><b>3 to 4</b>clients at a time as head of social media at a marketing agency, growing each page to 2,000 to 3,000 followers in 3 to 6 months.</div>
   </div>
+  <div class="quotes">
   <blockquote class="quote">“Nyah understands service businesses at a level most people don't. Her content strategy is sharp, her execution is consistent, and she genuinely cares about results. I would trust her with any account in our portfolio.”<cite>Ethan Wolfe, Owner, Alpha Agency</cite></blockquote>
+  <blockquote class="quote">“It has been incredibly informative and has given us concrete steps to build our business social media presence.”<cite>Carol Moore, Sisters in Action Complete LLC</cite></blockquote>
+  </div>
  </div>
 </section>
 

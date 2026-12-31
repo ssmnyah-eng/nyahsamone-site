@@ -1,0 +1,22 @@
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(/web-ai/fonts/playfairdisplay-0.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(/web-ai/fonts/montserrat-0.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Polished beauty editorial headings with clear appointment and service details. */
+body{font-family:"Montserrat",sans-serif;}
+body h1,body h2,body h3{font-family:"Playfair Display",serif;}
+body button,body input,body select,body textarea{font-family:"Montserrat",sans-serif;}
+body .concept,body .eyebrow,body .logo small{font-family:"Montserrat",sans-serif;}
+.logo,.logo>i,.salon-hero h1,.ribbon{font-family:"Playfair Display",serif}.salon-hero h1{font-size:clamp(50px,5.5vw,82px);line-height:1.14;letter-spacing:-.045em}h1,h2,h3{font-weight:400;line-height:1.18;letter-spacing:-.025em}.logo{font-size:27px}.logo>i{font-size:43px}.logo small{font-size:8px;letter-spacing:2px}.ribbon{font-size:18px}nav{gap:20px;font-size:11px}@media(max-width:800px){.salon-hero h1{font-size:clamp(43px,9.2vw,64px)}h1{font-size:43px}h2{font-size:39px}.logo{font-size:24px}.logo>i{font-size:38px}}

@@ -1,0 +1,23 @@
+/* Compact mobile headers; override the legacy always-open navigation rules. */
+@media(max-width:1080px){
+ body .nav{position:sticky!important;top:0!important;z-index:1000}
+ body .nav .nav-inner{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;justify-content:space-between!important;height:70px!important;min-height:70px!important;padding-top:0!important;padding-bottom:0!important;gap:16px}
+ body .nav .logo{display:block!important;flex:1;min-width:0;font-size:20px!important}
+ body .nav .logo small{font-size:7px!important;letter-spacing:1.4px}
+ body .nav .social-menu{display:block!important;flex:none;min-width:72px;min-height:44px;padding:10px 16px;color:#fff;border:1px solid #a5bacb;background:transparent;border-radius:5px;font:600 13px sans-serif}
+ body .nav #social-nav{display:none!important;position:absolute!important;top:100%!important;left:12px!important;right:12px!important;width:auto!important;max-width:none!important;max-height:min(60svh,430px)!important;overflow-x:hidden!important;overflow-y:auto!important;overscroll-behavior:contain;padding:12px 18px!important;flex-direction:column!important;flex-wrap:nowrap!important;align-items:stretch!important;gap:0!important;background:#061d32;border:1px solid #ffffff25;border-radius:0 0 8px 8px;box-shadow:0 12px 30px #0004}
+ body .nav #social-nav.open{display:flex!important}
+ body .nav #social-nav a,body .nav #social-nav a:not(.pill-btn){display:flex!important;align-items:center;font-size:12px!important;min-height:42px;padding:10px 4px!important;white-space:normal!important}
+ body .nav #social-nav .pill-btn{display:flex!important;margin:10px 0 3px!important;justify-content:center}
+ html{scroll-padding-top:85px!important}
+}
+@media(max-width:900px){
+ body.creative-studio>nav{position:sticky;top:0;padding:12px 5%!important;min-height:70px;gap:15px}
+ body.creative-studio>nav .brand{font-size:21px;min-width:0}
+ body.creative-studio>nav .brand small{font-size:6px;letter-spacing:1px}
+ body.creative-studio>nav .menu{display:block!important;flex:none;min-width:72px;min-height:44px;color:#fff;border:1px solid #aaa6bb;background:transparent;border-radius:5px;padding:10px 16px}
+ body.creative-studio>nav #studio-nav{display:none!important;position:absolute;top:100%!important;left:12px;right:12px;width:auto;max-height:min(60svh,390px);overflow:auto;overscroll-behavior:contain;flex-direction:column;align-items:stretch;gap:0;padding:12px 18px;background:#11162d;border:1px solid #ffffff25;border-radius:0 0 8px 8px;box-shadow:0 12px 30px #0004}
+ body.creative-studio>nav #studio-nav.open{display:flex!important}
+ body.creative-studio>nav #studio-nav a{display:flex;align-items:center;min-height:44px;padding:12px 4px;font-size:13px;border-bottom:1px solid #ffffff20}
+ body.creative-studio>nav #studio-nav .btn{margin:10px 0 3px;padding:13px 16px;justify-content:center}
+}

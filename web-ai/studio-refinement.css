@@ -1,0 +1,115 @@
+/* Studio refinement: preserve project imagery and interactions; edit the framing. */
+body.creative-studio{--ink:#182635;--muted:#4b565e;--paper:#f5f3ed;--violet:#ced8dc;--peach:#d6b18e;background:var(--paper);color:var(--ink)}
+.creative-studio .notice{background:#172635;color:#d4d9db;letter-spacing:.8px;border-color:#ffffff16}
+.creative-studio nav{background:#182635;color:#f7f5ef;backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom:1px solid #ffffff24}
+.creative-studio .brand{font-family:'Lato',sans-serif;font-weight:700;letter-spacing:.03em}
+.creative-studio .brand small{letter-spacing:1.2px;color:#d1d8dd}
+.creative-studio .hero{background:#182635;min-height:700px}
+.creative-studio .hero:before,.creative-studio .hero:after{content:none;background:none}
+.creative-studio .orbit,.creative-studio .floating-star{display:none}
+.creative-studio .signal-dot{background:#cbd6dc;box-shadow:none}
+.creative-studio .hero h1{font-family:'Lato',sans-serif;font-size:clamp(46px,5vw,74px);font-weight:700;line-height:1.08;letter-spacing:-.04em;max-width:650px;margin:27px 0}
+.creative-studio .hero-copy{padding-top:70px;padding-bottom:70px}
+.creative-studio .hero-copy>p:not(.eyebrow){max-width:450px;font-size:16px;line-height:1.8;color:#e0e4e5}
+.creative-studio .hero-copy .hero-caption{font-size:11px!important;letter-spacing:0;color:#c5cfd5!important;line-height:1.6;max-width:370px}
+.creative-studio .hero .eyebrow{color:#d5dde1;letter-spacing:1px;font-size:10px;font-weight:700}
+.creative-studio .browser-scene,.creative-studio .scene-system{box-shadow:0 12px 28px #0002;border-radius:4px}
+.creative-studio .btn{border-radius:3px;box-shadow:none;transform:none;transition:background-color .18s,color .18s}
+.creative-studio .btn:hover{transform:none;background:#315265;color:#fff;box-shadow:none}
+.creative-studio .hero .btn,.creative-studio nav .btn{background:#d8e1e5;color:#162b39}
+.creative-studio .hero .btn:hover,.creative-studio nav .btn:hover{background:#f5f3ed;color:#162b39}
+.creative-studio .outline{background:transparent;color:#182635;border-color:#7b888e}
+.creative-studio .outline:hover{background:#182635;color:#fff}
+.creative-studio .eyebrow,.creative-studio .num{font-family:'Lato',sans-serif;letter-spacing:.75px;font-weight:700}
+.creative-studio .sectionhead .eyebrow{color:#4b616b;font-size:11px;letter-spacing:.7px;margin-bottom:15px}
+.creative-studio .sectionhead h2,.creative-studio #about h2,.creative-studio #faq h2,.creative-studio #start h2,.creative-studio #process h2{font-family:'Lato',sans-serif;font-weight:700;font-style:normal;font-size:clamp(32px,3.5vw,48px);line-height:1.16;letter-spacing:-.035em}
+.creative-studio .sectionhead h2 em{font-family:inherit;font-style:normal;font-weight:inherit;color:inherit}
+.creative-studio .sectionhead>p{color:#4b565e;font-size:15px;line-height:1.8;max-width:490px}
+.creative-studio .wrap{padding-top:80px;padding-bottom:80px}
+.creative-studio #work{background:#f5f3ed}
+.creative-studio #work .portfolio-thumb{border-radius:3px}
+.creative-studio #work .workcard h3{font-family:'Lato',sans-serif;font-size:26px;font-weight:700;letter-spacing:-.025em}
+.creative-studio #work .workcard>small{color:#586b73;font-size:10px;letter-spacing:.7px}
+.creative-studio #work .workcard>p{font-size:14px;line-height:1.8;color:#4b565e}
+.creative-studio .portfolio-toolbar{border-color:#c5cbc8;letter-spacing:.6px}
+.creative-studio .conversion-banner{background:#dbe2df;color:#182635;border-block:1px solid #b9c5c5}
+.creative-studio .conversion-banner-copy{font-size:clamp(17px,1.6vw,23px);letter-spacing:-.2px;font-weight:700}
+.creative-studio .conversion-banner-copy b{font-size:17px;color:#516a72}
+.creative-studio .conversion-banner-actions{background:#dbe2df;box-shadow:-12px 0 25px #dbe2df}
+.creative-studio .conversion-banner-actions a,.creative-studio .banner-pause{color:#182635;border-color:#72878d}
+.creative-studio #playground{background:#e8eeeb;border-top:1px solid #bccac5;border-bottom:1px solid #bccac5}
+.creative-studio #playground .sectionhead{align-items:end}
+.creative-studio .experience-panels{background:#f8f8f3;border-color:#bbc9c2;box-shadow:none;border-radius:4px}
+.creative-studio .experience-selector button{color:#526569;border-color:#a5b6af}
+.creative-studio .experience-selector button[aria-selected=true]{color:#183b48;border-color:#183b48}
+.creative-studio .quote-result{background:#193847;color:#fff;border-radius:3px}
+.creative-studio .quote-result p,.creative-studio .quote-result>span{color:#e0e8eb}
+.creative-studio .tool-header h3{font-family:'Lato',sans-serif;font-weight:700;font-size:24px;letter-spacing:-.03em}
+.creative-studio #services{background:#f5f3ed;padding-top:80px!important}
+.creative-studio #services .sectionhead{max-width:1250px}
+.creative-studio #services .systems-grid{column-gap:48px;row-gap:50px}
+.creative-studio #services .service{border-radius:0;border-bottom:1px solid #c1c9c7;padding-bottom:30px}
+.creative-studio #services .service>.num{color:#536a73;letter-spacing:.6px;font-size:10px}
+.creative-studio #services .service>h3{font-family:'Lato',sans-serif;font-weight:700;font-size:25px;letter-spacing:-.025em;line-height:1.25}
+.creative-studio #services .service>p{font-size:15px;line-height:1.85;max-width:510px}
+.creative-studio .service-link{color:#214b60;border-color:#8ba0a7;font-weight:700;font-size:13px;text-decoration:none}
+.creative-studio .scope-note{border:0;border-left:3px solid #567582;border-radius:0;background:#e7ece8;padding:28px 32px}
+.creative-studio .scope-note h3{font-family:'Lato',sans-serif;font-size:21px;font-weight:700}
+.creative-studio #pricing{padding-top:80px!important;background:#edece5}
+.creative-studio #pricing .grid{gap:24px;align-items:stretch}
+.creative-studio #pricing .price{background:#f8f7f1;border:1px solid #b9c2c0;box-shadow:none;border-radius:3px;transform:none;transition:none}
+.creative-studio #pricing .price:hover{transform:none;box-shadow:none}
+.creative-studio #pricing .featured-price{background:#182f3e;color:#fff;border-color:#182f3e}
+.creative-studio #pricing .featured-price p,.creative-studio #pricing .featured-price .eyebrow{color:#dce5e9}
+.creative-studio #pricing .featured-price .btn{background:#dce5e9;color:#182f3e}
+.creative-studio #pricing .price h3{font-family:'Lato',sans-serif;font-size:23px;font-weight:700;letter-spacing:-.02em}
+.creative-studio #pricing .price>strong{font-family:'Lato',sans-serif;font-size:48px;font-weight:700;letter-spacing:-2px}
+.creative-studio #maintenance{background:#f5f3ed;border-top:1px solid #c2c9c5}
+.creative-studio .maintenance-card{border:0;border-top:2px solid #657e87;border-radius:0;background:transparent;padding:25px 16px 20px}
+.creative-studio .maintenance-card h3,.creative-studio .maintenance-addon h3{font-family:'Lato',sans-serif;font-weight:700;font-size:23px}
+.creative-studio .maintenance-addon{background:#e2e8e4;border-color:#b8c7bf;border-radius:3px}
+.creative-studio #additional{background:#edece5;padding-top:65px!important}
+.creative-studio #additional .service{border-top:1px solid #b9c4bf;border-radius:0;background:transparent}
+.creative-studio #additional .service h3{font-family:'Lato',sans-serif;font-size:23px;font-weight:700}
+.creative-studio #about{background:#f5f3ed;border-top:1px solid #c1c9c5}
+.creative-studio #about .studio-bio-photo{box-shadow:none;border-radius:3px;align-self:start}
+.creative-studio #about .studio-bio-photo img{border-radius:3px}
+.creative-studio #about .studio-bio-copy>p{font-size:15px;color:#44515b;line-height:1.85}
+.creative-studio #about .studio-bio-copy>.eyebrow{font-size:11px;color:#536a73}
+.creative-studio #process{background-color:#182635}
+.creative-studio #process h2{color:#f7f5ef}
+.creative-studio #process .eyebrow{color:#d4dfe5}
+.creative-studio #process h3{font-family:'Lato',sans-serif;line-height:1.4;font-weight:700;font-size:20px;letter-spacing:-.01em}
+.creative-studio #process p{color:#d3dce2;font-size:14px;line-height:1.85}
+.creative-studio #faq{background:#f5f3ed}
+.creative-studio #faq summary{font-family:'Lato',sans-serif;font-size:16px;line-height:1.5;font-weight:700}
+.creative-studio #start{background:#e4ebe7!important;border-top:1px solid #b8c6bd}
+.creative-studio #start p{color:#44565a}
+.creative-studio footer{background:#182635;color:#d1dce2}
+@media(max-width:800px){
+ .creative-studio .hero{min-height:0}
+ .creative-studio .hero-copy{padding-top:45px;padding-bottom:24px}
+ .creative-studio .hero h1{font-size:clamp(40px,9.6vw,64px);letter-spacing:-.045em;line-height:1.1}
+ .creative-studio .hero-copy>p:not(.eyebrow){font-size:15px;line-height:1.8}
+ .creative-studio .hero .actions{gap:18px;flex-wrap:wrap}
+ .creative-studio .hero-copy .hero-caption{max-width:340px;font-size:10px!important}
+ .creative-studio .sectionhead h2,.creative-studio #about h2,.creative-studio #faq h2,.creative-studio #start h2,.creative-studio #process h2{font-size:clamp(30px,7.6vw,42px);line-height:1.18}
+ .creative-studio .wrap{padding-top:55px;padding-bottom:55px}
+ .creative-studio #services,.creative-studio #pricing{padding-top:55px!important}
+ .creative-studio #work .workcard h3{font-size:24px}
+ .creative-studio #services .systems-grid{row-gap:30px}
+ .creative-studio .maintenance-card h3{min-height:0}
+ .creative-studio .conversion-banner-actions{box-shadow:none}
+}
+
+/* Align corresponding package rows even when headings wrap. */
+.creative-studio #pricing .price>.package-art{flex-shrink:0;flex-basis:155px}
+.creative-studio #pricing .price>.eyebrow{min-height:2.8em;line-height:1.4}
+.creative-studio #pricing .price>h3{min-height:2.4em;line-height:1.2}
+.creative-studio #pricing .price>strong{display:block;line-height:1.15;white-space:nowrap}
+@supports(grid-template-rows:subgrid){
+ .creative-studio #pricing .price{display:grid;grid-template-rows:subgrid;grid-row:span 7;row-gap:0}
+ .creative-studio #pricing .price>.eyebrow,.creative-studio #pricing .price>h3{min-height:0}
+ .creative-studio #pricing .price>.btn{align-self:end;justify-self:start}
+}
+@media(max-width:750px){.creative-studio #pricing .price>.eyebrow,.creative-studio #pricing .price>h3{min-height:0}}

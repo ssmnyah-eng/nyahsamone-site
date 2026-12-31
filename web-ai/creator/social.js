@@ -1,0 +1,1 @@
+const platform=new URLSearchParams(location.search).get('platform');const names={instagram:'Instagram',tiktok:'TikTok',pinterest:'Pinterest'};if(names[platform])document.querySelector('#platform-title').textContent=names[platform]+' / concept feed';

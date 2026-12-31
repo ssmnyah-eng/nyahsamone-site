@@ -1,0 +1,22 @@
+@font-face {
+  font-family: 'Libre Baskerville';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(/web-ai/fonts/librebaskerville-0.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(/web-ai/fonts/sourcesans3-0.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Established, considered home-improvement character with practical service information. */
+body{font-family:"Source Sans 3",sans-serif;}
+body h1,body h2,body h3{font-family:"Libre Baskerville",serif;}
+body button,body input,body select,body textarea{font-family:"Source Sans 3",sans-serif;}
+body .concept,body .eyebrow,body .logo small{font-family:"Source Sans 3",sans-serif;}
+.brand{font-family:"Source Sans 3",sans-serif;font-weight:700}.brand small{font-family:"Source Sans 3",sans-serif}h1{font-size:clamp(42px,5.5vw,78px);line-height:1.13;letter-spacing:-.045em}h2{font-size:clamp(34px,4vw,55px);line-height:1.16;letter-spacing:-.035em}h3{font-family:"Source Sans 3",sans-serif;font-weight:600}.hero-copy p{font-size:16px}@media(max-width:800px){h1{font-size:clamp(39px,8.4vw,58px)}h2{font-size:36px}.brand{font-size:23px}.brand small{letter-spacing:2px}}

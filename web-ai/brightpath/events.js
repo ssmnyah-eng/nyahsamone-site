@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-event]').forEach(b=>b.addEventListener('click',()=>document.querySelector('#event-title').textContent=b.dataset.event));

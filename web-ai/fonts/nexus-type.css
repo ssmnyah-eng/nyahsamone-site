@@ -1,0 +1,23 @@
+@font-face {
+  font-family: 'Orbitron';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(/web-ai/fonts/orbitron-0.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/web-ai/fonts/ibmplexsans-0.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Technical display lettering with readable operational interface text. */
+body{font-family:"IBM Plex Sans",sans-serif;}
+body h1,body h2,body h3{font-family:"Orbitron",sans-serif;}
+body button,body input,body select,body textarea{font-family:"IBM Plex Sans",sans-serif;}
+body .concept,body .eyebrow,body .logo small{font-family:"IBM Plex Sans",sans-serif;}
+.wordmark{font-family:"Orbitron",sans-serif;font-weight:500;font-size:22px;letter-spacing:2px}.wordmark span,h1 span{font-family:"IBM Plex Sans",sans-serif}#entrance h1{font-family:"Orbitron",sans-serif;font-weight:400;letter-spacing:.07em;font-size:clamp(66px,11vw,160px)}h2{font-family:"IBM Plex Sans",sans-serif;font-weight:500}h3,h4{font-family:"IBM Plex Sans",sans-serif}.stat strong{font-family:"Orbitron",sans-serif;font-size:28px;font-weight:400;font-variant-numeric:tabular-nums;letter-spacing:-.05em}.search input{min-width:0}.project-card h3{line-height:1.35}@media(max-width:800px){#entrance h1{font-size:clamp(44px,10.5vw,78px);letter-spacing:.045em}.wordmark{font-size:10px;letter-spacing:0}.stat strong{font-size:23px}}

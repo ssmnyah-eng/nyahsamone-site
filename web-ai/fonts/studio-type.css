@@ -1,0 +1,48 @@
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/web-ai/fonts/lato-0.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/web-ai/fonts/lato-1.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(/web-ai/fonts/newsreader-0.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Creative, precise studio typography with a readable geometric body. */
+.studio{font-family:"Lato",sans-serif;}
+.studio h1,.studio h2,.studio h3{font-family:"Newsreader",serif;}
+.studio button,.studio input,.studio select,.studio textarea{font-family:"Lato",sans-serif;}
+.studio .concept,.studio .eyebrow,.studio .logo small{font-family:"Lato",sans-serif;}
+.studio .brand{font-family:"Newsreader",serif;font-weight:700}.studio .brand small{font-family:"Lato",sans-serif;font-weight:500}
+.creative-studio .hero h1{font-family:"Newsreader",serif;font-weight:500;font-size:clamp(54px,5.8vw,88px);line-height:1.08;letter-spacing:-.055em}
+.creative-studio .creative-word,.creative-studio h2 em{font-family:"Newsreader",serif;font-weight:400;letter-spacing:-.035em}
+.creative-studio .art-type{font-family:"Newsreader",serif;letter-spacing:-.055em}.creative-studio .art-type em{font-family:"Newsreader",serif}
+.creative-studio .scene-content h2,.creative-studio .scene-brand,.creative-studio .scene-beauty em,.creative-studio .creator-preview span,.creative-studio .atelier-preview span,.creative-studio .maison-thumb,.creative-studio .fieldstone-thumb span{font-family:"Newsreader",serif}
+.creative-studio #work .workcard h3{font-family:"Newsreader",serif}.creative-studio .quote-result output{font-family:"Newsreader",serif;font-variant-numeric:tabular-nums}
+@media(max-width:1050px) and (min-width:801px){.creative-studio .hero h1{font-size:clamp(48px,5.8vw,61px)}}
+@media(max-width:800px){.creative-studio .hero h1{font-size:clamp(48px,8.8vw,72px)}.creative-studio .brand{font-size:20px}.creative-studio .sectionhead h2{font-size:44px}}
+@media(max-width:370px){.creative-studio .hero h1{font-size:46px}.creative-studio .sectionhead h2{font-size:39px}}
+
+/* A quieter editorial rhythm; emphasis uses weight and color rather than decorative italics. */
+.creative-studio .hero h1{font-weight:500;letter-spacing:-.035em;line-height:1.07}
+.creative-studio .creative-word,.creative-studio h2 em,.creative-studio .art-type em{font-style:normal}
+.creative-studio h2{letter-spacing:-.035em;line-height:1.12}
+.studio .brand{font-family:"Lato",sans-serif;letter-spacing:.025em;font-size:22px;font-weight:700}
+.creative-studio .art-type{font-family:"Lato",sans-serif;font-size:clamp(60px,6.5vw,96px);letter-spacing:-.04em}
+.creative-studio .hero-copy .hero-caption{letter-spacing:1px}
+.creative-studio .sectionhead p{font-size:15px}
+@media(max-width:800px){.studio .brand{font-size:20px}.creative-studio .hero h1{font-size:clamp(50px,9vw,72px)}.creative-studio .art-type{font-size:80px}}
